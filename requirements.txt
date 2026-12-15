@@ -1,0 +1,13 @@
+python-dotenv
+mcp
+langchain-mcp-adapters
+langchain-groq
+yfinance
+requests
+psycopg2-binary
+chromadb
+numpy
+scikit-learn
+rich
+torch
+pandas
